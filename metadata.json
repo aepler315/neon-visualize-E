@@ -1,0 +1,6 @@
+{
+  "name": "ChromaMix Lab",
+  "description": "Mixed-stereo audio visualization research workbench for inventing stem-free visual methods, evaluating suite chemistry versus visual mud, and recording open-ended experiments.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
